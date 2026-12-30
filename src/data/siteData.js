@@ -16,8 +16,8 @@ export const site = {
     href: 'https://mnbsoft.com/contact-us',
   },
   logo: {
-    dark: '/assets/logos/black-logo.webp',
-    light: '/assets/logos/white-logo.webp',
+    dark: '/assets/logos/m6-eyes-logo.png',
+    light: '/assets/logos/m6-eyes-logo.png',
     alt: 'MNB Soft logo — Technology @ Work',
   },
   contact: {
